@@ -2630,6 +2630,7 @@ std::string getPseudoPotentialFileName(const std::string& element) {
         {"Bk", "Bk.paw.z_19.ld1.uni-marburg.v0.upf"},
         {"B",  "b_pbe_v1.4.uspp.F.UPF"},
         {"Br", "br_pbe_v1.4.uspp.F.UPF"},
+        {"C",  "C.pbe-n-kjpaw_psl.1.0.0.UPF"},
         {"Ca", "Ca_pbe_v1.uspp.F.UPF"},
         {"Cd", "Cd.pbe-dn-rrkjus_psl.0.3.1.UPF"},
         {"Ce", "Ce.paw.z_12.atompaw.wentzcovitch.v1.2.upf"},

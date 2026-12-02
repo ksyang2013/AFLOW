@@ -333,7 +333,8 @@ string AVASP_Get_PseudoPotential_PAW_PBE(string species) {
     if(species=="Ar") return "Ar"; // unique choice...     [PAW_PBE]
     if(species=="As") return "As"; // unique choice...     [PAW_PBE]
     if(species=="Au") return "Au"; // unique choice...     [PAW_PBE]
-    if(species=="B")  return "B_h"; // STEFANO     [PAW_PBE]
+    if(species=="B")  return "B"; // KESONG 2025-11-14
+    //if(species=="B")  return "B_h"; // STEFANO     [PAW_PBE]
     //if(species=="B")  return "B"; //vasp recommends     [PAW_PBE]
     if(species=="Ba") return "Ba_sv"; // unique choice...     [PAW_PBE]
     //if(species=="Ba") return "Ba_sv_GW"; // Ba_sv gives positive energy for isolated Ba atom 

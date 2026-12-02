@@ -2746,10 +2746,12 @@ namespace KBIN {
         xvasp.INCAR.str(std::string());
         xvasp.aopts.flag("FLAG::XVASP_INCAR_changed",TRUE);
         vector<string> vkey; 
-        string stag = "IBRION; NSW; ISIF; NELM; NELMIN;ISMEAR; SIGMA";
-        aurostd::string2tokens(stag, vkey, ";");
-        string stmp =  aurostd::RemoveLineWithKeyword(FileContent, vkey, true);
-        xvasp.INCAR << aurostd::RemoveEmptyLines(stmp);  //remove empty line but not remove "\n" 
+        if (!(vflags.KBIN_VASP_INCAR_MODE.flag("EXTERNAL"))) {
+            string stag = "IBRION; NSW; ISIF; NELM; NELMIN;ISMEAR; SIGMA";
+            aurostd::string2tokens(stag, vkey, ";");
+            string stmp =  aurostd::RemoveLineWithKeyword(FileContent, vkey, true);
+            xvasp.INCAR << aurostd::RemoveEmptyLines(stmp);  //remove empty line but not remove "\n" 
+        }
         KBIN::XVASP_WRITE_INCAR_Static(xvasp, vflags, "STATIC", "# Performing STATIC");
         // check for LDA/GGA
         if(xvasp.POTCAR_TYPE=="LDA" || xvasp.POTCAR_TYPE=="GGA") {
